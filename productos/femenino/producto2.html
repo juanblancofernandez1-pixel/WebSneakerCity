@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- FAVICONS -->
+    <link href="/img/SDSDSmini.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="/css/cssProductos/producto1.css">
+
+    <title>Lo mas destacado - Sneaker City</title>
+  </head>
+  <body>
+    <!-- <h1>Hello, world!</h1> -->
+    <!--HEADER-->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-light bg-light w-80">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="/index.html"><img src="/img/ICONONEGRO.png" alt="" id="logo"></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fw-bold">
+              <li class="nav-item" id="li.text">
+                <a class="nav-link " aria-current="page" href="/lomasdestacado.html">Lo más destacado</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/femenina.html">Mujer</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./masculina.html">Hombre</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./proximamente.html">Niño/a</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Colecciones
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="./masculina.html">Hombre</a></li>
+                  <li><a class="dropdown-item" href="./femenina.html">Mujer</a></li>
+                  <li><a class="dropdown-item" href="./lomasdestacado.html">Ñiño/a</a></li>
+                </ul>
+              </li>
+            </ul>
+            
+          </div>
+        </div>
+      </nav>
+    </header>
+    
+<main class="container">
+
+    <div class="product-grid">
+
+        <!-- Galería -->
+        <div class="gallery">
+            <div class="thumbs">
+                <img src="/img/Nueva carpeta/MUJER/2/1.avif" class="thumb active">
+                <img src="/img/Nueva carpeta/MUJER/2/2.avif" class="thumb">
+                <img src="/img/Nueva carpeta/MUJER/2/3.avif" class="thumb">
+                <img src="/img/Nueva carpeta/MUJER/2/4.avif" class="thumb">
+            </div>
+
+            <div class="main-image-wrapper">
+                <img id="mainImage" src="/img/Nueva carpeta/MUJER/2/1.avif" class="main-image">
+                <!-- 🔵 DOTS (solo mobile) -->
+                <div class="dots-container" id="dotsContainer"></div>
+            </div>
+        </div>
+
+        <!-- Detalles del producto -->
+        <div class="details">
+            <h1 class="product-title">Ja 3 "Spooky Season"</h1>
+            <p class="category">Zapatilla - Mujer</p>
+            <p class="price">999 Bs</p>
+
+            <h3 class="label">Tallas disponibles</h3>
+            <div class="size-grid">
+                <button class="size">EU 35.5</button>
+                <button class="size">EU 36</button>
+                <button class="size">EU 36.5</button>
+                <button class="size">EU 37.5</button>
+                <button class="size">EU 38.5</button>
+                <button class="size">EU 39</button>
+                <button class="size">EU 40</button>
+            </div>
+
+            <p>
+              Las Ja 3, renovadas. La suela exterior con tracción de diseño exclusivo y la espuma ZoomX reactiva te ayudan a darlo todo en cada jugada, mientras que los colgantes de los cordones de edición especial con forma de colmillo te dan un toque más agresivo. El terrorífico estampado de huevos de Pascua retro que se esconde en la parte superior de la zapatilla recuerda subliminalmente a tus oponentes que se enfrentan a una auténtica bestia. Porque un Ja feliz es un Ja aterrador.
+            </p>
+            <p class="note">
+                Este producto queda excluido de las promociones y descuentos del sitio.
+            </p>
+        </div>
+
+    </div>
+
+</main>
+
+
+  <footer class="footer">
+    <div class="footer-info">
+
+        <div class="footer-item">
+            <img src="/img/iconos/ubication.png" alt="Dirección">
+            <p>Av. Principal 123, Ciudad</p>
+        </div>
+
+        <div class="footer-item">
+            <img src="/img/iconos/emaill.png" alt="Email">
+            <p>contacto@miempresa.com</p>
+        </div>
+
+        <div class="footer-item">
+            <img src="/img/iconos/calendar.png" alt="Horario">
+            <p>Lunes a Viernes — 8:00 a 18:00</p>
+        </div>
+
+    </div>
+
+    <div class="footer-logo">
+        <img src="/img/ICONOBLANCO.png" alt="Logo Empresa">
+    </div>
+  </footer>
+
+    <script>
+    const thumbs = document.querySelectorAll(".thumb");
+const mainImage = document.getElementById("mainImage");
+
+let currentIndex = 0;
+
+// Cambiar imagen al hacer clic en miniaturas
+thumbs.forEach((thumb, index) => {
+    thumb.addEventListener("click", () => {
+        currentIndex = index;
+        updateImage();
+    });
+});
+
+function updateImage() {
+    mainImage.src = thumbs[currentIndex].src;
+    thumbs.forEach(t => t.classList.remove("active"));
+    thumbs[currentIndex].classList.add("active");
+}
+
+/* ----- SWIPE DETECTION FOR MOBILE ----- */
+let startX = 0;
+let endX = 0;
+
+function handleTouchStart(e) {
+    startX = e.touches[0].clientX;
+}
+
+function handleTouchMove(e) {
+    endX = e.touches[0].clientX;
+}
+
+function handleTouchEnd() {
+    let diff = startX - endX;
+
+    if (Math.abs(diff) > 50) {
+        if (diff > 0) {
+            // Deslizó hacia la izquierda → siguiente imagen
+            nextImage();
+        } else {
+            // Deslizó hacia la derecha → imagen anterior
+            prevImage();
+        }
+    }
+}
+
+function nextImage() {
+    currentIndex = (currentIndex + 1) % thumbs.length;
+    updateImage();
+}
+
+function prevImage() {
+    currentIndex = (currentIndex - 1 + thumbs.length) % thumbs.length;
+    updateImage();
+}
+
+// Activar swipe SOLO en móvil
+if (window.innerWidth <= 900) {
+    mainImage.addEventListener("touchstart", handleTouchStart);
+    mainImage.addEventListener("touchmove", handleTouchMove);
+    mainImage.addEventListener("touchend", handleTouchEnd);
+}
+</script>
+    <!-- <script src="/js/particles.js"></script>
+    <script src="/js/sssS.js"></script> -->
+
+
+    <!-- Optional JavaScript; choose one of the two! -->
+
+    <!-- Option 1: Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+    <!-- Option 2: Separate Popper and Bootstrap JS -->
+    <!--
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+    -->
+  </body>
+</html>
